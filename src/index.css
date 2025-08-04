@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body.theme1 {
+  @apply bg-white text-black font-sans;
+}
+
+body.theme2 {
+  @apply bg-gray-900 text-black font-serif;
+}
+
+body.theme3 {
+  @apply bg-gradient-to-r from-pink-200 via-yellow-100 to-green-100 text-purple-900 font-['Pacifico'];
+}
